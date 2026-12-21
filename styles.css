@@ -51,7 +51,8 @@ h1 span { display: inline-block; }
 .pista { position: absolute; right: -2%; bottom: 8px; display: flex; flex-direction: column; align-items: center; font-weight: 700; font-size: 15px; transition: opacity .3s; }
 .pista svg { width: 54px; }
 .pista.fuera { opacity: 0; }
-.selector { grid-area: selector; display: flex; flex-wrap: wrap; gap: 10px; }
+.selector { grid-area: selector; display: flex; gap: 10px; }
+.selector .rodaja { flex: 0 1 62px; height: auto; aspect-ratio: 1; }
 .rodaja { width: 62px; height: 62px; padding: 0; border-radius: 50%; border: 5px solid var(--c); overflow: hidden; background: var(--c); transition: transform .25s; flex: none; }
 .rodaja svg { border-radius: 50%; overflow: hidden; }
 .rodaja:hover { transform: rotate(25deg); }
