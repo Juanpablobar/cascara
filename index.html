@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cáscara: carcasas que se pelan</title>
+<meta name="description" content="Carcasas para teléfono con piel de fruta. Jala la esquina y descubre la pulpa. Combina dos frutas y crea tu propio injerto.">
+<meta name="theme-color" content="#cdf04e">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Cáscara: carcasas que se pelan">
+<meta property="og:description" content="Carcasas para teléfono con piel de fruta. Jala la esquina y descubre la pulpa.">
+<meta property="og:url" content="https://juanpablobar.github.io/cascara/">
+<meta property="og:image" content="https://juanpablobar.github.io/cascara/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juanpablobar.github.io/cascara/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#frutas">Saltar al catálogo</a>
+
+<header class="barra">
+  <a class="logo" href="#inicio" aria-label="Cáscara, inicio">cáscara</a>
+  <nav aria-label="Principal">
+    <a href="#frutas">Frutas</a><a href="#injertos">Injertos</a><a href="#servicios">Servicios</a><a href="#puestos">Puestos</a>
+  </nav>
+  <button class="bolsa" id="abrir-bolsa" type="button">Bolsa <span id="cuenta">0</span></button>
+</header>
+
+<main>
+<section class="heroe" id="inicio">
+  <div class="heroe-texto">
+    <h1 id="palabra" aria-label="cáscara"><span>c</span><span>á</span><span>s</span><span>c</span><span>a</span><span>r</span><span>a</span></h1>
+    <p class="intro">Carcasas para teléfono que se pelan. Por fuera llevan piel de fruta; jalas la esquina y aparece la pulpa.</p>
+    <p class="acciones"><a class="boton" href="#frutas">Ver las ocho frutas</a><a class="enlace" href="#injertos">Combinar dos</a></p>
+  </div>
+  <div class="heroe-funda">
+    <div id="funda-heroe" class="funda"></div>
+    <p class="pista" id="pista"><svg viewBox="0 0 70 46" aria-hidden="true"><path d="M66 38C44 44 22 34 9 12M7 27 8 10 24 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Jala la esquina</p>
+    <button class="boton claro" id="pelar-heroe" type="button">Pelar</button>
+  </div>
+  <div class="selector" id="selector-heroe" role="group" aria-label="Elige una fruta"></div>
+</section>
+
+<section class="banda" id="frutas">
+  <div class="cabeza">
+    <h2>Fruta de temporada, todo el año</h2>
+    <label class="campo">¿Qué teléfono tienes?<select id="modelo" class="modelo"></select></label>
+  </div>
+  <p class="ayuda">Toca una carcasa para pelarla.</p>
+  <ul class="catalogo" id="catalogo"></ul>
+</section>
+
+<section class="banda anatomia" id="anatomia">
+  <h2>Protege como protege una fruta</h2>
+  <div class="capas">
+    <div id="dibujo-capas"></div>
+    <dl>
+      <div data-capa="0"><dt>Epicarpio</dt><dd>La lámina que se pela. Tiene la textura de la fruta y un adhesivo que se quita y se pone sin dejar rastro.</dd></div>
+      <div data-capa="1"><dt>Mesocarpio</dt><dd>La pulpa. Un cuerpo flexible con esquinas de aire que se comprime en la caída y absorbe el golpe.</dd></div>
+      <div data-capa="2"><dt>Endocarpio</dt><dd>El forro suave que toca tu teléfono. Lleva microfibra y un aro magnético para carga inalámbrica.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="banda injertos" id="injertos">
+  <div class="taller">
+    <h2>Haz un injerto</h2>
+    <p>Ponle a una fruta la pulpa de otra. Hay 56 combinaciones y cada una tiene nombre propio.</p>
+    <fieldset><legend>Cáscara de <b id="de-piel"></b></legend><div class="rodajas" id="elige-piel"></div></fieldset>
+    <fieldset><legend>Pulpa de <b id="de-pulpa"></b></legend><div class="rodajas" id="elige-pulpa"></div></fieldset>
+    <div class="campos">
+      <label class="campo">Nombre en la etiqueta<input id="texto" maxlength="11" autocomplete="off" placeholder="Opcional"></label>
+      <label class="campo">Teléfono<select id="modelo-2" class="modelo"></select></label>
+    </div>
+    <p class="acciones"><button class="boton" id="agregar-injerto" type="button"></button><button class="enlace" id="sorpresa" type="button">Sorpréndeme</button></p>
+  </div>
+  <div class="resultado">
+    <p class="nombre-injerto" id="nombre-injerto" aria-live="polite"></p>
+    <button class="funda" id="funda-injerto" type="button" aria-label="Pelar o cerrar tu injerto"></button>
+  </div>
+</section>
+
+<section class="banda" id="servicios">
+  <h2>También hacemos esto</h2>
+  <ul class="servicios">
+    <li><h3>Cáscara suelta</h3><p>Cambia solo la lámina exterior y conserva tu carcasa. Es como estrenar.</p><strong>$149</strong></li>
+    <li><h3>Mica al momento</h3><p>Cristal templado colocado en el puesto, sin burbujas, en lo que te tomas un jugo.</p><strong>$199</strong></li>
+    <li><h3>Injertos para equipos</h3><p>Desde 20 piezas, con el nombre de cada persona en su etiqueta.</p><strong>Desde $379</strong></li>
+    <li><h3>Composta</h3><p>Trae tu carcasa vieja, de cualquier marca. La reciclamos y te descontamos en la nueva.</p><strong>&minus;$80</strong></li>
+  </ul>
+</section>
+
+<section class="banda puestos" id="puestos">
+  <h2>Ven a tocar la fruta</h2>
+  <ul id="lista-puestos"></ul>
+</section>
+
+<section class="banda dudas" id="dudas">
+  <h2>Dudas maduras</h2>
+  <div>
+    <details open><summary>¿Cuántas veces se puede pelar?</summary><p>Las que quieras. Si el adhesivo pierde fuerza, enjuaga la lámina con agua, déjala secar y vuelve a pegar.</p></details>
+    <details><summary>¿Huele a fruta?</summary><p>No. Lo probamos y terminamos todos con hambre.</p></details>
+    <details><summary>¿Cuánto tarda el envío?</summary><p>De 2 a 4 días hábiles en México. Es gratis a partir de $800. Los injertos tardan un día más porque se arman a mano.</p></details>
+    <details><summary>¿Y si no le queda a mi teléfono?</summary><p>Tienes 30 días para cambiarla en cualquier puesto o por paquetería.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="gigante" aria-hidden="true">cáscara</p>
+  <div class="pie">
+    <p>hola@cascara.example<br>55 5555 0142</p>
+    <p>Atención en línea<br>Lunes a domingo, 9:00 a 21:00</p>
+    <p>Proyecto conceptual. La marca, los precios, los puestos y los datos de contacto son ficticios.</p>
+  </div>
+</footer>
+
+<dialog id="bolsa" aria-labelledby="titulo-bolsa">
+  <div class="bolsa-cabeza"><h2 id="titulo-bolsa">Tu bolsa</h2><button class="cerrar" id="cerrar-bolsa" type="button" aria-label="Cerrar bolsa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></button></div>
+  <ul id="renglones"></ul>
+  <div id="cierre"></div>
+</dialog>
+<p id="aviso" role="status"></p>
+
+<noscript><p class="banda">Activa JavaScript para ver las carcasas ilustradas y usar la bolsa.</p></noscript>
+<script src="frutas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
